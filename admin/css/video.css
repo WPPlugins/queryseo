@@ -1,0 +1,138 @@
+.qpv-wrap [hidden] {
+	display: none !important;
+}
+.qpv-wrap .qpv-panel {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px;
+	margin: 18px 0;
+}
+.qpv-wrap .qpv-panel select {
+	min-width: 320px;
+	max-width: 100%;
+}
+.qpv-wrap .qpv-layout {
+	display: grid;
+	grid-template-columns: minmax(0, 860px) minmax(260px, 340px);
+	gap: 24px;
+	align-items: start;
+}
+@media (max-width: 1100px) {
+	.qpv-wrap .qpv-layout {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+.qpv-wrap .qpv-stage {
+	background: #0b2545;
+	border-radius: 8px;
+	overflow: hidden;
+	box-shadow: 0 4px 18px rgba(0, 0, 0, 0.15);
+}
+.qpv-wrap .qpv-stage canvas,
+.qpv-wrap .qpv-stage video {
+	display: block;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 16 / 9;
+}
+.qpv-wrap .qpv-scenes {
+	display: flex;
+	gap: 6px;
+	margin: 12px 0 0;
+}
+.qpv-wrap .qpv-scenes .qpv-on {
+	background: #2271b1;
+	border-color: #2271b1;
+	color: #fff;
+}
+.qpv-wrap .qpv-note {
+	color: #646970;
+	margin: 8px 0 0;
+}
+.qpv-wrap .qpv-progress {
+	height: 8px;
+	margin-top: 14px;
+	background: #dcdcde;
+	border-radius: 4px;
+	overflow: hidden;
+}
+.qpv-wrap .qpv-progress span {
+	display: block;
+	height: 100%;
+	width: 0;
+	background: #2271b1;
+	transition: width 0.15s linear;
+}
+.qpv-wrap .qpv-status {
+	font-size: 14px;
+	min-height: 1.5em;
+}
+.qpv-wrap .qpv-status.qpv-error {
+	color: #b32d2e;
+}
+.qpv-wrap .qpv-actions {
+	display: flex;
+	gap: 10px;
+}
+.qpv-wrap .qpv-side {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	padding: 4px 18px 12px;
+}
+.qpv-wrap .qpv-side h2 {
+	font-size: 15px;
+	margin: 14px 0 4px;
+}
+.qpv-wrap .qpv-side h3 {
+	font-size: 13px;
+	margin: 18px 0 6px;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: #50575e;
+}
+.qpv-wrap .qpv-field {
+	margin: 8px 0;
+}
+.qpv-wrap .qpv-field label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 3px;
+}
+.qpv-wrap .qpv-field input,
+.qpv-wrap .qpv-field textarea {
+	width: 100%;
+}
+.qpv-wrap .qpv-row {
+	display: grid;
+	grid-template-columns: 2fr 3fr;
+	gap: 6px;
+	margin: 6px 0;
+}
+.qpv-wrap .qpv-row input {
+	width: 100%;
+	min-width: 0;
+}
+
+.qpv-wrap .qpv-music {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin: 14px 0 0;
+	padding: 10px 12px;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+}
+.qpv-wrap .qpv-music label {
+	font-weight: 600;
+}
+.qpv-wrap .qpv-music .description {
+	flex-basis: 100%;
+	margin: 0;
+}
+.qpv-wrap .qpv-music:empty {
+	display: none;
+}

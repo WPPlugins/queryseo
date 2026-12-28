@@ -1,0 +1,61 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "querypress/search",
+	"title": "Live Search",
+	"category": "widgets",
+	"icon": "search",
+	"description": "Your directory with live search and filters.",
+	"keywords": [
+		"search",
+		"directory",
+		"filters",
+		"listings",
+		"querypress"
+	],
+	"textdomain": "paco-live-search",
+	"attributes": {
+		"source": {
+			"type": "string",
+			"default": ""
+		},
+		"category": {
+			"type": "string",
+			"default": ""
+		},
+		"perPage": {
+			"type": "number",
+			"default": 0
+		},
+		"form": {
+			"type": "string",
+			"default": ""
+		},
+		"showFilters": {
+			"type": "boolean",
+			"default": true
+		},
+		"showCategoryFilter": {
+			"type": "boolean",
+			"default": true
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [
+			"wide",
+			"full"
+		]
+	},
+	"editorScript": "querypress-block-editor",
+	"editorStyle": "querypress-public",
+	"example": {
+		"viewportWidth": 1000,
+		"attributes": {
+			"perPage": 3,
+			"form": "wide",
+			"showFilters": true,
+			"showCategoryFilter": false
+		}
+	}
+}

@@ -1,0 +1,20 @@
+Music included in Paco Live Search & Directory
+==============================================
+
+All tracks are dedicated to the public domain under the
+Creative Commons CC0 1.0 Universal Public Domain Dedication:
+https://creativecommons.org/publicdomain/zero/1.0/
+
+You can use them in your videos, including commercial videos,
+with no attribution required. Each track was cut to a short length,
+its volume was levelled and a fade-out was added.
+
+1. "Tropical Welcome intro" by Ondrosik
+   Source:  https://freemusicarchive.org/music/Ondrosik/no-words/tropical-welcome-intro/
+   License: CC0 1.0 Universal (checked on 22 December 2026)
+   File:    tropical-welcome.mp3
+
+2. "Fresh start" by Ondrosik
+   Source:  https://freemusicarchive.org/music/Ondrosik/burnout/fresh-start/
+   License: CC0 1.0 Universal (checked on 22 December 2026)
+   File:    fresh-start.mp3
