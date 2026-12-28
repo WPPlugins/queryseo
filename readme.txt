@@ -4,7 +4,7 @@ Tags: internal links, pillar pages, topic clusters, cannibalization, seo
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.7.1
+Stable tag: 1.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -53,6 +53,8 @@ QuerySEO is part of a family of plugins by the same author, made to work togethe
 * **<a href="https://wordpress.org/plugins/paco-live-search/">Paco Live Search &amp; Directory</a>** (free): build a searchable directory with your own fields. Its records, categories and city field are used by QuerySEO for the directory pages and the structured data automatically.
 * **<a href="https://wordpress.org/plugins/querycompare/">QueryCompare</a>** (free): visitors compare listings side by side.
 * **<a href="https://wordpress.org/plugins/querylinkhealth/">QueryLinkHealth</a>** (free): finds broken links and expired listings in your directory.
+
+You will find all of them, with their status and an install button, in <strong>QuerySEO &gt; QueryPress family</strong> (or in <strong>Live Search &gt; QueryPress family</strong> when Paco Live Search &amp; Directory is active, so the family is never shown twice). That page only shows information: nothing is installed or sent anywhere on its own.
 
 QuerySEO also works on its own on any blog or website: pillars, clusters, cannibalization, orphan pages and topic links don't need a directory.
 
@@ -111,6 +113,13 @@ Deactivating removes the topic link blocks, the directory pages and the structur
 8. A directory page built from your listings, linked to its category and its city.
 
 == Changelog ==
+
+= 1.0.0 =
+* First stable version on WordPress.org.
+* New "QueryPress family" page in the QuerySEO menu: the other plugins of the family, whether they are installed and active, and a button to install or activate them with the standard WordPress screens. It only shows information on its own page: nothing is installed or sent anywhere on its own. If Paco Live Search & Directory is active, the page is not added, because Live Search already shows the family.
+* A small, dismissible message on the QuerySEO screen asks for a review once the plugin has been in use for a week and has analyzed your site. It can be postponed or closed for good.
+* The address of the directory pages starts as "explore" on sites in English and other languages, and as "explorar" on sites in Spanish. Sites that already saved an address keep it.
+* Readme: screenshots.
 
 = 0.7.1 =
 * The addresses of the directory pages are only added while the directory pages are turned on, and never when a page or post already uses that address. A page or post always wins over a directory page.

@@ -94,7 +94,7 @@ class QuerySEO_Hubs {
 	public static function base() {
 		$settings = QuerySEO_Settings::get();
 		$base     = sanitize_title( $settings['hub_base'] );
-		return '' !== $base ? $base : 'explorar';
+		return '' !== $base ? $base : QuerySEO_Settings::default_base();
 	}
 
 	/**

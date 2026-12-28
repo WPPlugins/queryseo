@@ -59,7 +59,7 @@ class QuerySEO_Settings {
 			'topic_precision' => 'normal',
 			'links_mode'      => 'off',
 			'hubs_mode'       => 'off',
-			'hub_base'        => 'explorar',
+			'hub_base'        => self::default_base(),
 			'hub_plural'      => '',
 			'schema_types'    => array(),
 			'schema_mode'     => 'off',
@@ -260,7 +260,17 @@ class QuerySEO_Settings {
 	}
 
 	/**
-	 * Currency of the prices when the owner has not chosen one, from the language of the site.
+	 * Default word for the address of the directory pages: "explorar" on Spanish sites, "explore" on the rest.
+	 * Sites that already saved an address keep it.
+	 *
+	 * @return string
+	 */
+	public static function default_base() {
+		return 0 === strpos( (string) get_locale(), 'es' ) ? 'explorar' : 'explore';
+	}
+
+	/**
+	 * Default currency for the structured data, from the site language.
 	 *
 	 * @return string ISO 4217 code.
 	 */
@@ -476,11 +486,11 @@ class QuerySEO_Settings {
 
 		// The address of the directory pages must not take over addresses that already exist.
 		$refused  = '';
-		$base     = ( isset( $input['hub_base'] ) && '' !== sanitize_title( $input['hub_base'] ) ) ? sanitize_title( $input['hub_base'] ) : 'explorar';
+		$base     = ( isset( $input['hub_base'] ) && '' !== sanitize_title( $input['hub_base'] ) ) ? sanitize_title( $input['hub_base'] ) : self::default_base();
 		$previous = sanitize_title( self::get()['hub_base'] );
 		if ( $base !== $previous && '' !== self::base_conflict( $base ) ) {
 			$refused = $base;
-			$base    = ( '' !== $previous && '' === self::base_conflict( $previous ) ) ? $previous : 'explorar';
+			$base    = ( '' !== $previous && '' === self::base_conflict( $previous ) ) ? $previous : self::default_base();
 		}
 
 		$settings = array(
